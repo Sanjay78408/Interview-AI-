@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>InterviewX | AI Interview Command Center</title>
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- CSS -->
+    <link
+        rel="stylesheet"
+        href="interview.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     BACKGROUND EFFECTS
+===================================================== -->
+
+<div class="background">
+
+    <div class="orb orb-one"></div>
+
+    <div class="orb orb-two"></div>
+
+    <div class="orb orb-three"></div>
+
+</div>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header class="navbar">
+
+    <div class="brand">
+
+        <div class="brand-icon">
+
+            <i class="fa-solid fa-brain"></i>
+
+        </div>
+
+        <div>
+
+            <h2>
+                Interview<span>X</span>
+            </h2>
+
+            <small>
+                AI Interview Command Center
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <nav>
+
+        <a href="#dashboard"
+           class="active">
+
+            Dashboard
+
+        </a>
+
+        <a href="#interview">
+
+            Practice
+
+        </a>
+
+        <a href="#skills">
+
+            Skills
+
+        </a>
+
+        <a href="#history">
+
+            History
+
+        </a>
+
+    </nav>
+
+
+    <div class="nav-profile">
+
+        <div class="notification">
+
+            <i class="fa-regular fa-bell"></i>
+
+            <span></span>
+
+        </div>
+
+
+        <div class="profile">
+
+            <div class="profile-avatar">
+
+                SV
+
+            </div>
+
+            <div>
+
+                <strong>
+                    Sanjay
+                </strong>
+
+                <small>
+                    Level 08
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     MAIN DASHBOARD
+===================================================== -->
+
+<main>
+
+
+<!-- =====================================================
+     WELCOME SECTION
+===================================================== -->
+
+<section
+    class="welcome"
+    id="dashboard"
+>
+
+    <div>
+
+        <div class="status-pill">
+
+            <span class="status-dot"></span>
+
+            AI INTERVIEWER ONLINE
+
+        </div>
+
+
+        <h1>
+
+            Ready for your
+            <span>next challenge?</span>
+
+        </h1>
+
+
+        <p>
+
+            Train with an AI interviewer that adapts
+            to your skills, analyzes your answers and
+            identifies exactly what you need to improve.
+
+        </p>
+
+    </div>
+
+
+    <div class="streak-card">
+
+        <div class="fire-icon">
+
+            🔥
+
+        </div>
+
+        <div>
+
+            <strong>
+                12 Day
+            </strong>
+
+            <small>
+                Practice Streak
+            </small>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     TOP STAT CARDS
+===================================================== -->
+
+<section class="stats-grid">
+
+
+    <div class="stat-card">
+
+        <div class="stat-icon purple">
+
+            <i class="fa-solid fa-bullseye"></i>
+
+        </div>
+
+        <div>
+
+            <small>
+                READINESS
+            </small>
+
+            <strong>
+                82%
+            </strong>
+
+            <span class="positive">
+                +7% this week
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <div class="stat-icon cyan">
+
+            <i class="fa-solid fa-microphone"></i>
+
+        </div>
+
+        <div>
+
+            <small>
+                INTERVIEWS
+            </small>
+
+            <strong>
+                24
+            </strong>
+
+            <span>
+                6 this week
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <div class="stat-icon green">
+
+            <i class="fa-solid fa-bolt"></i>
+
+        </div>
+
+        <div>
+
+            <small>
+                XP EARNED
+            </small>
+
+            <strong>
+                4,820
+            </strong>
+
+            <span>
+                Level 08
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <div class="stat-icon orange">
+
+            <i class="fa-solid fa-clock"></i>
+
+        </div>
+
+        <div>
+
+            <small>
+                PRACTICE TIME
+            </small>
+
+            <strong>
+                11.4h
+            </strong>
+
+            <span>
+                +2.1h this week
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     INTERVIEW COMMAND CENTER
+===================================================== -->
+
+<section
+    class="command-center"
+    id="interview"
+>
+
+
+    <!-- LEFT CONTROL PANEL -->
+
+    <div class="control-panel">
+
+        <div class="panel-heading">
+
+            <div>
+
+                <span class="mini-label">
+                    INTERVIEW MODE
+                </span>
+
+                <h2>
+                    Choose your challenge
+                </h2>
+
+            </div>
+
+            <i class="fa-solid fa-sliders"></i>
+
+        </div>
+
+
+        <!-- Interview Modes -->
+
+        <div class="mode-grid">
+
+
+            <button
+                class="mode-card active"
+                data-mode="technical"
+            >
+
+                <div class="mode-icon">
+
+                    <i class="fa-solid fa-code"></i>
+
+                </div>
+
+                <strong>
+                    Technical
+                </strong>
+
+                <small>
+                    Coding & concepts
+                </small>
+
+            </button>
+
+
+            <button
+                class="mode-card"
+                data-mode="hr"
+            >
+
+                <div class="mode-icon">
+
+                    <i class="fa-solid fa-user-tie"></i>
+
+                </div>
+
+                <strong>
+                    HR
+                </strong>
+
+                <small>
+                    Behavioral questions
+                </small>
+
+            </button>
+
+
+            <button
+                class="mode-card"
+                data-mode="coding"
+            >
+
+                <div class="mode-icon">
+
+                    <i class="fa-solid fa-terminal"></i>
+
+                </div>
+
+                <strong>
+                    Coding
+                </strong>
+
+                <small>
+                    Solve problems
+                </small>
+
+            </button>
+
+
+            <button
+                class="mode-card"
+                data-mode="system"
+            >
+
+                <div class="mode-icon">
+
+                    <i class="fa-solid fa-network-wired"></i>
+
+                </div>
+
+                <strong>
+                    System Design
+                </strong>
+
+                <small>
+                    Architecture
+                </small>
+
+            </button>
+
+        </div>
+
+
+        <!-- Difficulty -->
+
+        <div class="difficulty">
+
+            <label>
+                Difficulty
+            </label>
+
+
+            <div class="difficulty-options">
+
+                <button>
+                    Easy
+                </button>
+
+                <button class="selected">
+                    Medium
+                </button>
+
+                <button>
+                    Hard
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Target Role -->
+
+        <div class="target-role">
+
+            <label>
+                Target Position
+            </label>
+
+
+            <div class="select-box">
+
+                <i class="fa-solid fa-briefcase"></i>
+
+                <select id="targetRole">
+
+                    <option>
+                        Full Stack Developer
+                    </option>
+
+                    <option>
+                        Python Developer
+                    </option>
+
+                    <option>
+                        Java Developer
+                    </option>
+
+                    <option>
+                        Software Engineer
+                    </option>
+
+                    <option>
+                        Data Analyst
+                    </option>
+
+                    <option>
+                        Cybersecurity Analyst
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <button
+            class="start-interview"
+            id="startInterview"
+        >
+
+            <i class="fa-solid fa-play"></i>
+
+            Start AI Interview
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </button>
+
+    </div>
+
+
+
+    <!-- RIGHT AI INTERVIEWER -->
+
+    <div class="ai-panel">
+
+
+        <div class="ai-header">
+
+            <div class="ai-status">
+
+                <div class="ai-avatar">
+
+                    <div class="avatar-ring">
+
+                        <i class="fa-solid fa-brain"></i>
+
+                    </div>
+
+                    <span></span>
+
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        Nova
+                    </strong>
+
+                    <small>
+                        AI Interviewer • Online
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="interview-timer">
+
+                <i class="fa-regular fa-clock"></i>
+
+                <span id="timer">
+                    15:00
+                </span>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- AI Question -->
+
+        <div class="question-area">
+
+            <div class="question-number">
+
+                QUESTION 01 / 10
+
+            </div>
+
+
+            <h2 id="questionText">
+
+                Tell me about yourself and
+                your experience as a developer.
+
+            </h2>
+
+
+            <div class="ai-thinking">
+
+                <div class="wave">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+                <small>
+                    Nova is listening...
+                </small>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Answer Area -->
+
+        <div class="answer-area">
+
+            <div class="answer-top">
+
+                <span>
+
+                    YOUR RESPONSE
+
+                </span>
+
+
+                <div class="confidence">
+
+                    <i class="fa-solid fa-face-smile"></i>
+
+                    Confidence
+
+                    <strong id="confidenceValue">
+                        78%
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <textarea
+                id="answerInput"
+                placeholder="Type your answer here..."
+            ></textarea>
+
+
+            <div class="answer-actions">
+
+                <button
+                    class="mic-button"
+                    id="micButton"
+                >
+
+                    <i class="fa-solid fa-microphone"></i>
+
+                    Speak
+
+                </button>
+
+
+                <button
+                    class="submit-answer"
+                    id="submitAnswer"
+                >
+
+                    Submit Answer
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     LIVE PERFORMANCE
+===================================================== -->
+
+<section
+    class="performance-section"
+    id="skills"
+>
+
+
+    <div class="section-header">
+
+        <div>
+
+            <span class="mini-label">
+                LIVE ANALYTICS
+            </span>
+
+            <h2>
+                Your Interview DNA
+            </h2>
+
+        </div>
+
+
+        <button class="view-report">
+
+            View Full Report
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </button>
+
+    </div>
+
+
+    <div class="performance-grid">
+
+
+        <!-- Main Score -->
+
+        <div class="performance-card score-performance">
+
+            <div class="score-header">
+
+                <span>
+                    OVERALL PERFORMANCE
+                </span>
+
+                <i class="fa-solid fa-chart-line"></i>
+
+            </div>
+
+
+            <div class="big-score">
+
+                <div class="score-ring">
+
+                    <div>
+
+                        <strong>
+                            82
+                        </strong>
+
+                        <small>
+                            / 100
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <p>
+                Excellent progress! You're
+                <strong>18%</strong> away from
+                interview-ready.
+            </p>
+
+
+            <div class="score-progress">
+
+                <div
+                    style="width:82%"
+                ></div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Skill Matrix -->
+
+        <div class="performance-card">
+
+            <div class="score-header">
+
+                <span>
+                    SKILL MATRIX
+                </span>
+
+                <i class="fa-solid fa-layer-group"></i>
+
+            </div>
+
+
+            <div class="skill-matrix">
+
+
+                <div class="skill-row">
+
+                    <div>
+
+                        <span>
+                            JavaScript
+                        </span>
+
+                        <strong>
+                            91%
+                        </strong>
+
+                    </div>
+
+                    <div class="mini-progress">
+
+                        <span
+                            style="width:91%"
+                        ></span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="skill-row">
+
+                    <div>
+
+                        <span>
+                            Problem Solving
+                        </span>
+
+                        <strong>
+                            84%
+                        </strong>
+
+                    </div>
+
+                    <div class="mini-progress">
+
+                        <span
+                            style="width:84%"
+                        ></span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="skill-row">
+
+                    <div>
+
+                        <span>
+                            Communication
+                        </span>
+
+                        <strong>
+                            76%
+                        </strong>
+
+                    </div>
+
+                    <div class="mini-progress">
+
+                        <span
+                            style="width:76%"
+                        ></span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="skill-row">
+
+                    <div>
+
+                        <span>
+                            System Design
+                        </span>
+
+                        <strong>
+                            63%
+                        </strong>
+
+                    </div>
+
+                    <div class="mini-progress">
+
+                        <span
+                            style="width:63%"
+                        ></span>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Weak Area -->
+
+        <div class="performance-card weakness-card">
+
+            <div class="score-header">
+
+                <span>
+                    AI DETECTED
+                </span>
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+            </div>
+
+
+            <div class="weakness-icon">
+
+                <i class="fa-solid fa-puzzle-piece"></i>
+
+            </div>
+
+
+            <h3>
+                System Design
+            </h3>
+
+
+            <p>
+
+                Your answers need more
+                architectural depth.
+
+            </p>
+
+
+            <button class="practice-btn">
+
+                Practice This Skill
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     INTERVIEW HISTORY
+===================================================== -->
+
+<section
+    class="history-section"
+    id="history"
+>
+
+
+    <div class="section-header">
+
+        <div>
+
+            <span class="mini-label">
+                YOUR JOURNEY
+            </span>
+
+            <h2>
+                Recent Interviews
+            </h2>
+
+        </div>
+
+    </div>
+
+
+    <div class="history-table">
+
+
+        <div class="history-head">
+
+            <span>
+                INTERVIEW
+            </span>
+
+            <span>
+                TYPE
+            </span>
+
+            <span>
+                SCORE
+            </span>
+
+            <span>
+                DATE
+            </span>
+
+            <span>
+                STATUS
+            </span>
+
+        </div>
+
+
+        <div class="history-row">
+
+            <div class="interview-name">
+
+                <div class="history-icon purple-bg">
+
+                    <i class="fa-solid fa-code"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Full Stack Developer
+                    </strong>
+
+                    <small>
+                        Technical Round
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <span>
+                Technical
+            </span>
+
+
+            <strong class="score-green">
+                91%
+            </strong>
+
+
+            <span>
+                Today
+            </span>
+
+
+            <span class="completed">
+                Completed
+            </span>
+
+        </div>
+
+
+        <div class="history-row">
+
+            <div class="interview-name">
+
+                <div class="history-icon cyan-bg">
+
+                    <i class="fa-solid fa-user-tie"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Software Engineer
+                    </strong>
+
+                    <small>
+                        HR Round
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <span>
+                HR
+            </span>
+
+
+            <strong class="score-yellow">
+                78%
+            </strong>
+
+
+            <span>
+                Yesterday
+            </span>
+
+
+            <span class="completed">
+                Completed
+            </span>
+
+        </div>
+
+
+        <div class="history-row">
+
+            <div class="interview-name">
+
+                <div class="history-icon orange-bg">
+
+                    <i class="fa-solid fa-terminal"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Python Developer
+                    </strong>
+
+                    <small>
+                        Coding Round
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <span>
+                Coding
+            </span>
+
+
+            <strong class="score-green">
+                86%
+            </strong>
+
+
+            <span>
+                2 days ago
+            </span>
+
+
+            <span class="completed">
+                Completed
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     AI TIP
+===================================================== -->
+
+<section class="ai-tip">
+
+    <div class="tip-icon">
+
+        <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+    </div>
+
+
+    <div>
+
+        <span>
+            NOVA'S TIP OF THE DAY
+        </span>
+
+        <h3>
+
+            Don't just tell interviewers what you did.
+            Show them the measurable impact.
+
+        </h3>
+
+    </div>
+
+
+    <button>
+
+        Practice →
+
+    </button>
+
+</section>
+
+
+
+</main>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <div class="footer-brand">
+
+        <div class="brand-icon">
+
+            <i class="fa-solid fa-brain"></i>
+
+        </div>
+
+        <div>
+
+            <strong>
+                InterviewX
+            </strong>
+
+            <small>
+                Train smarter. Interview better.
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <p>
+
+        AI-powered interview preparation platform
+        designed for the next generation of developers.
+
+    </p>
+
+
+    <div class="footer-social">
+
+        <a href="#">
+            <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-brands fa-linkedin"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-envelope"></i>
+        </a>
+
+    </div>
+
+
+    <span class="copyright">
+
+        © 2026 InterviewX. All rights reserved.
+
+    </span>
+
+</footer>
+
+
+
+<!-- JavaScript -->
+
+<script src="interview.js"></script>
+
+
+</body>
+
+</html>
